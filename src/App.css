@@ -1,0 +1,17 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.margin {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+  color: red;
+}
+
+.red{
+  color: red;
+}
